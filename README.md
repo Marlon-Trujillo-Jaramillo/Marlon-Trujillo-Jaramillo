@@ -15,6 +15,7 @@
 |---|---|---|
 | **[Lavadero](https://github.com/Marlon-Trujillo-Jaramillo/lavadero)** | Multi-tenant SaaS for car washes: bookings, employee agenda, plans with online payments. Modular monolith with DDD bounded contexts, PostgreSQL Row-Level Security proven by Testcontainers tests, architecture enforced by ArchUnit. | Java 21 · Spring Boot 3 · PostgreSQL · Flutter · Riverpod |
 | **[Dale Otra Vida](https://github.com/Marlon-Trujillo-Jaramillo/dale-otra-vida)** · [live demo](https://dale-otra-vida.serverpod.space) | Community app to donate, exchange, sell or lend things. Real-time chat over WebSockets, row-locked reservations, on-device image compression with signed uploads, push notifications, PWA. | Flutter · Dart · Serverpod · PostgreSQL · Firebase |
+| **[OmniBiz](https://github.com/Marlon-Trujillo-Jaramillo/omnibiz)** | Offline point of sale for small shops: encrypted local database (AES-256-GCM), atomic checkout, barcode scanning, customer credit, PDF receipts. 177 tests. | Flutter · Riverpod · Cryptography |
 | **[shotlog-mcp](https://github.com/Marlon-Trujillo-Jaramillo/shotlog-mcp)** | Open-source MCP server that lets AI assistants capture and document screenshots as evidence. Published on PyPI and the official MCP Registry. | Python · MCP · Docker |
 
 ### 🛠️ Tech
