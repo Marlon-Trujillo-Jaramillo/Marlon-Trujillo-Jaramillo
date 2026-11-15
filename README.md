@@ -1,37 +1,30 @@
-# 💻 Marlon Trujillo | Full Stack Developer  
+### Hi, I'm Marlon 👋
 
+**Software Developer** from Medellín, Colombia. I build cross-platform apps with **Flutter** and the backends behind them with **Spring Boot** and **Dart (Serverpod)**. Currently a Software Engineering student at Pascual Bravo and preparing the **AWS Certified Developer – Associate**.
 
-## 🚀 About Me  
-👋 ¡Hola! Soy **Marlon Trujillo**, un apasionado desarrollador **Full Stack** con habilidades en:  
-- **Frontend:** Flutter, HTML, CSS, JavaScript, windowsforms, blazor, Angular
-- **Backend:** SpringBoot, C#
-- **Database:** MySQL, MongoDB  
-
-Siempre estoy en constante aprendizaje y buscando desafíos que me ayuden a mejorar mis habilidades.  
+- 📱 Flutter developer at **RapiCredit** (Android, iOS and Web, CI/CD, automated testing)
+- 🏗️ I care about architecture: DDD, Clean / Hexagonal Architecture, tests that enforce it
+- 🌱 Learning: AWS, event-driven systems with Kafka
+- 📫 [LinkedIn](https://www.linkedin.com/in/marlon-trujillo-5b661734a/) · tj.marlon0605@gmail.com
 
 ---
 
-## 🛠 Tech Stack  
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)  
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)  
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)  
-![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)  
-![WinForms](https://img.shields.io/badge/WinForms-%230078D6.svg?style=for-the-badge&logo=windows&logoColor=white)  
-![MySQL](https://img.shields.io/badge/MySQL-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)  
-![MongoDB](https://img.shields.io/badge/MongoDB-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white)  
-![Blazor](https://img.shields.io/badge/Blazor-%237138C8.svg?style=for-the-badge&logo=blazor&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84.svg?style=for-the-badge&logo=android-studio&logoColor=white)
+### ⭐ Featured projects
 
----
+| Project | What it is | Stack |
+|---|---|---|
+| **[Lavadero](https://github.com/Marlon-Trujillo-Jaramillo/lavadero)** | Multi-tenant SaaS for car washes: bookings, employee agenda, plans with online payments. Modular monolith with DDD bounded contexts, PostgreSQL Row-Level Security proven by Testcontainers tests, architecture enforced by ArchUnit. | Java 21 · Spring Boot 3 · PostgreSQL · Flutter · Riverpod |
+| **[Dale Otra Vida](https://github.com/Marlon-Trujillo-Jaramillo/dale-otra-vida)** · [live demo](https://dale-otra-vida.serverpod.space) | Community app to donate, exchange, sell or lend things. Real-time chat over WebSockets, row-locked reservations, on-device image compression with signed uploads, push notifications, PWA. | Flutter · Dart · Serverpod · PostgreSQL · Firebase |
+| **[shotlog-mcp](https://github.com/Marlon-Trujillo-Jaramillo/shotlog-mcp)** | Open-source MCP server that lets AI assistants capture and document screenshots as evidence. Published on PyPI and the official MCP Registry. | Python · MCP · Docker |
 
-## 💊 GitHub Stats  
-![Marlon's GitHub Stats](https://github-readme-stats.vercel.app/api?username=marlontrujillo&show_icons=true&theme=radical&cache_seconds=1)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=marlontrujillo&layout=compact&theme=radical)  
+### 🛠️ Tech
 
----
+**Mobile & frontend:** Flutter (Android, iOS, Web) · Dart · Riverpod · Kotlin & Swift (platform channels)
+**Backend:** Java · Spring Boot · Serverpod · REST APIs · WebSockets · JWT
+**Data:** PostgreSQL · Flyway · Firebase
+**Quality & delivery:** JUnit · ArchUnit · Testcontainers · Flutter tests · GitHub Actions · Docker
+**Learning:** AWS · Kafka
 
-## 🔗 Contacto  
-📧 **Email:** [tj.marlon0605@gmail.com] 
-🌛 **LinkedIn:** [www.linkedin.com/in/marlon-trujillo-jaramillo-980b55267]
+### 🎓 Certifications
 
-🌟 ¡No olvides seguirme y ver mis proyectos! 🚀
+Microsoft (Coursera): Foundations of Coding Full-Stack · Introduction to Programming With C# · Introduction to Web Development · Blazor for Front-End Development
